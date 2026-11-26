@@ -38,7 +38,6 @@ AutoCAD drafting, bar bending schedules (BBS), billing and quantities, and proje
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
   <img src="https://skillicons.dev/icons?i=bootstrap,css,d3,express,figma,git,html,js,mongodb,nodejs,prisma,postgres,postman,py,react&theme=dark&perline=15" alt="Bootstrap, CSS, D3, Express, Figma, Git, HTML, JavaScript, MongoDB, Node.js, Prisma, PostgreSQL, Postman, Python, React" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40" />
 </p>
 
 <p align="left">
