@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Muneeb Ahmad</h1>
 <h3 align="center">Web Developer | Civil Engineer | Gamer</h3>
 
-- 🔭 I’m currently working on **Family Tree Web App**
+- 🔭 I’m currently working on **[Family Tree Web App](https://khandaan-e-gulab.vercel.app/)** (live, try it!)
 
 - 📫 How to reach me **muneeb1@live.com**
 
@@ -14,7 +14,7 @@ Web Developer with a Civil Engineering background, building applications and cre
 
 <h3 align="left">Featured Projects:</h3>
 
-- 🌳 **Family Tree Web App** (in progress, private): a bilingual (English/Urdu) family tree with member profiles, photos and shared editing. React, Node.js, Prisma, PostgreSQL.
+- 🌳 **[Family Tree Web App](https://khandaan-e-gulab.vercel.app/)** (live, in progress; source code private): a bilingual (English/Urdu) family tree with member profiles, photos and shared editing. React, Node.js, Prisma, PostgreSQL.
 - 📏 **[Screen Ruler](https://github.com/Gujjarmag/Screen-Ruler)**: an always-on-top ruler for Windows that helps you read PDF drawings row by row. Python.
 - 🛒 **[React E-commerce Capstone](https://github.com/Gujjarmag/react-ecommerce-capstone)**: a product catalog with a cart and a responsive UI.
 - 💼 **[Portfolio](https://github.com/Gujjarmag/portfolio)**: my web development portfolio.
